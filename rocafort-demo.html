@@ -348,9 +348,12 @@ footer{border-top:1px solid var(--line);padding:34px 0}
 .visita .info li:last-child{border-bottom:1px solid var(--line)}
 .visita .info .ik{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);min-width:110px;padding-top:4px}
 .visita .info .iv{font-family:var(--serif);font-size:1.2rem}
-.map-frame{border-radius:6px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--panel)}
-.map-frame iframe{width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05) brightness(.85)}
-@media (max-width:880px){.visita-in{grid-template-columns:1fr;gap:40px}.map-frame{aspect-ratio:16/10}}
+.map-card{position:relative;display:block;border-radius:6px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--panel);text-decoration:none;transition:border-color .4s var(--ease)}
+.map-card:hover{border-color:var(--gold)}
+.map-svg{width:100%;height:100%;display:block}
+.map-pin-label{position:absolute;left:20px;top:20px;font-family:var(--serif);font-size:1.05rem;color:var(--ivory)}
+.map-open{position:absolute;left:20px;bottom:20px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);background:rgba(16,19,11,.7);padding:8px 16px;border-radius:999px;backdrop-filter:blur(6px)}
+@media (max-width:880px){.visita-in{grid-template-columns:1fr;gap:40px}.map-card{aspect-ratio:16/10}}
 
 /* ============ REVEALS ============ */
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
@@ -664,12 +667,24 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
         <li><span class="ik">Resta de l'any</span><span class="iv">Per encàrrec directe</span></li>
       </ul>
     </div>
-    <div class="map-frame reveal">
-      <iframe
-        src="https://www.google.com/maps?q=Rocafort+de+Vallbona,+Lleida&output=embed"
-        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        title="Mapa de Rocafort de Vallbona"></iframe>
-    </div>
+    <a class="map-card reveal" href="https://www.google.com/maps/search/?api=1&query=Rocafort+de+Vallbona+Lleida" target="_blank" rel="noopener" aria-label="Obre la ubicació a Google Maps">
+      <svg class="map-svg" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="400" height="300" fill="#161A0F"/>
+        <g stroke="rgba(201,160,80,0.22)" stroke-width="1" fill="none">
+          <path d="M0 90 C 80 70, 160 110, 240 85 S 380 100, 400 80"/>
+          <path d="M0 150 C 90 135, 170 170, 250 148 S 380 160, 400 145"/>
+          <path d="M0 215 C 70 200, 150 235, 230 210 S 370 225, 400 205"/>
+          <path d="M120 0 C 110 80, 140 150, 125 230 S 130 290, 120 300"/>
+          <path d="M270 0 C 260 90, 290 160, 275 240 S 280 300, 270 300"/>
+        </g>
+        <circle cx="200" cy="150" r="46" fill="rgba(201,160,80,0.08)"/>
+        <circle cx="200" cy="150" r="26" fill="rgba(201,160,80,0.14)"/>
+        <path d="M200 118 C 184 118, 172 130, 172 146 C 172 168, 200 192, 200 192 C 200 192, 228 168, 228 146 C 228 130, 216 118, 200 118 Z" fill="#C9A050"/>
+        <circle cx="200" cy="145" r="9" fill="#161A0F"/>
+      </svg>
+      <span class="map-pin-label">Rocafort de Vallbona · Lleida</span>
+      <span class="map-open">Obre a Google Maps →</span>
+    </a>
   </div>
 </section>
 
