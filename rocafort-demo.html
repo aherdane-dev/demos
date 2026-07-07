@@ -326,6 +326,32 @@ footer{border-top:1px solid var(--line);padding:34px 0}
 .veu p{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(1.8rem,4vw,3rem);line-height:1.28;color:var(--ivory);margin-bottom:36px}
 .veu cite{font-style:normal;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 
+/* ============ COM FUNCIONA ============ */
+.how{padding:170px 0;background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.how .sec-label{display:block;text-align:center;margin-bottom:20px}
+.how h2{font-family:var(--serif);font-weight:300;font-size:clamp(2.2rem,4.6vw,3.6rem);text-align:center;margin-bottom:70px}
+.how-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,60px);position:relative}
+.how-step{text-align:center}
+.how-step .hn{width:64px;height:64px;margin:0 auto 24px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.6rem;color:var(--gold)}
+.how-step h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin-bottom:12px}
+.how-step p{color:var(--muted);font-size:.95rem;max-width:26ch;margin:0 auto}
+@media (max-width:880px){.how-steps{grid-template-columns:1fr;gap:44px}}
+
+/* ============ LA VISITA ============ */
+.visita{padding:180px 0}
+.visita-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.visita .sec-label{display:block;margin-bottom:20px}
+.visita h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.06;margin-bottom:24px}
+.visita p{color:var(--muted);max-width:42ch;margin-bottom:36px}
+.visita .info{list-style:none}
+.visita .info li{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.visita .info li:last-child{border-bottom:1px solid var(--line)}
+.visita .info .ik{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);min-width:110px;padding-top:4px}
+.visita .info .iv{font-family:var(--serif);font-size:1.2rem}
+.map-frame{border-radius:6px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--panel)}
+.map-frame iframe{width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05) brightness(.85)}
+@media (max-width:880px){.visita-in{grid-template-columns:1fr;gap:40px}.map-frame{aspect-ratio:16/10}}
+
 /* ============ REVEALS ============ */
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .reveal.in{opacity:1;transform:none}
@@ -560,6 +586,32 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   </div>
 </section>
 
+
+<!-- ============ COM FUNCIONA ============ -->
+<section class="how">
+  <div class="wrap">
+    <span class="label sec-label reveal">Comprar és fàcil</span>
+    <h2 class="reveal">De la web a casa teva, en tres passos.</h2>
+    <div class="how-steps">
+      <div class="how-step reveal">
+        <div class="hn">1</div>
+        <h3>Tria el teu oli</h3>
+        <p>Ampolla, llauna o estoig de regal. El que necessitis, quan ho necessitis.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="hn">2</div>
+        <h3>Paga segur</h3>
+        <p>Pagament amb targeta, protegit. Sense trucades ni esperes.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="hn">3</div>
+        <h3>Rep-lo a casa</h3>
+        <p>T'arriba a qualsevol punt de la península. O el reculls al molí, gratis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ BOTIGA ============ -->
 <section class="shop" id="botiga">
   <div class="wrap">
@@ -595,6 +647,29 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
       </article>
     </div>
     <p class="note">Enviament a tota la península · Recollida gratuïta al molí · <em>Botiga de demostració</em></p>
+  </div>
+</section>
+
+
+<!-- ============ LA VISITA ============ -->
+<section class="visita" id="visita">
+  <div class="wrap visita-in">
+    <div class="reveal">
+      <span class="label sec-label">La visita</span>
+      <h2>Vine a veure on neix l'oli.</h2>
+      <p>El molí és al cor de Rocafort de Vallbona, sobre el turó. De mitjan novembre a mitjan gener pots visitar-lo i emportar-te l'oli acabat de fer.</p>
+      <ul class="info">
+        <li><span class="ik">On</span><span class="iv">Av. Muralla · Rocafort de Vallbona</span></li>
+        <li><span class="ik">Quan</span><span class="iv">Nov. – gen. · matí i tarda</span></li>
+        <li><span class="ik">Resta de l'any</span><span class="iv">Per encàrrec directe</span></li>
+      </ul>
+    </div>
+    <div class="map-frame reveal">
+      <iframe
+        src="https://www.google.com/maps?q=Rocafort+de+Vallbona,+Lleida&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Mapa de Rocafort de Vallbona"></iframe>
+    </div>
   </div>
 </section>
 
